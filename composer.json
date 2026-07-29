@@ -11,7 +11,7 @@
   ],
   "require":{
     "php":"^8.4",
-	"veasin/ff":">=0.2.0",
+	"veasin/ff":">=0.3.8",
     "ext-frankenphp":"*"
   },
   "autoload":{
@@ -19,7 +19,8 @@
       "ff\\":"src/"
     },
     "files":[
-      "src/franken.php"
+      "src/franken.php",
+      "bootstrap.php"
     ]
   }
 }
